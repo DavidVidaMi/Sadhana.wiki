@@ -1,0 +1,7 @@
+# Tempo aproximado por cada issue:
+
+- Esquelete e estructuración do xogo #2: 25-30 mins.
+- Pantalla principal #4: 15-20 mins.
+- Refactorizar clase Instrumento #8: 1 hora.
+- Instrumentos básicos pantalla 1 #5: 2 horas.
+- Crear un GDD básico do proxecto #1: 6 horas 30 mins.
