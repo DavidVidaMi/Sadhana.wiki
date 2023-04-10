@@ -22,3 +22,9 @@ Repartíronse tamén os roles que veñen a ser:
 ### Revisión e checkeo de como vai o equipo e o sprint.
 
 Miramos como foron indo as tarefas e como se ia desenvolvendo o equipo en xeral.
+
+## 080423:
+
+### Revisión e checkeo de como vai o equipo e o sprint.
+
+Miramos como foron indo as tarefas e como se ia desenvolvendo o equipo en xeral.
