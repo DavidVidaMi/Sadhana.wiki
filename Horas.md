@@ -5,3 +5,6 @@
 - Refactorizar clase Instrumento #8: 1 hora.
 - Instrumentos básicos pantalla 1 #5: 2 horas.
 - Crear un GDD básico do proxecto #1: 6 horas 30 mins.
+- Engadir sprite e audio aos prefabs instrumento: 15 mins.
+- Texto de Notas (puntuación) muy pequeño:
+- Botón de Compra del Saxofón no funciona:
